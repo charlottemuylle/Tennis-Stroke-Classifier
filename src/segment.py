@@ -58,4 +58,4 @@ if __name__ == "__main__":
 
     Path("data/processed").mkdir(parents=True, exist_ok=True)
     np.savez("data/processed/strokes.npz", X=X, y=y, groups=groups)
-    print("Opgeslagen in data/processed/strokes.npz")
+    print("Saved to data/processed/strokes.npz")

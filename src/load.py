@@ -41,4 +41,4 @@ if __name__ == "__main__":
    # Quick check: read all recordings and print a summary
     for path in sorted(Path("data/raw").glob("*.zip")):
         times, data, person, stroke = load_recording(path)
-        print(f"{person:10s} {stroke:9s} {len(times):5d} metingen, {times[-1] - times[0]:.1f} s")
+        print(f"{person:10s} {stroke:9s} {len(times):5d} samples, {times[-1] - times[0]:.1f} s")
